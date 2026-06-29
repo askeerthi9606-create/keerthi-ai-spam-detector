@@ -1,0 +1,6 @@
+streamlit==1.28.1
+scikit-learn==1.3.2
+pandas==2.1.3
+numpy==1.26.2
+kagglehub==0.2.2
+nltk==3.8.1
